@@ -305,7 +305,7 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-11-08T16:41:13Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "onetrueawk",
             "repo": "awk",
             "stars": 2236,
@@ -325,8 +325,8 @@
             "id": 136558084,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-15T21:59:15Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-29T01:59:43Z",
+            "open_issues": 3,
             "owner": "benhoyt",
             "repo": "goawk",
             "stars": 2072,
@@ -390,7 +390,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:35:36.235Z",
+    "last_updated": "2026-11-29T20:55:17.636Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AWK frameworks, libraries, software and resources",
