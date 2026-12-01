@@ -325,11 +325,11 @@
             "id": 136558084,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-29T01:59:43Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-30T04:26:08Z",
+            "open_issues": 2,
             "owner": "benhoyt",
             "repo": "goawk",
-            "stars": 2072,
+            "stars": 2073,
             "topics": [
               "awk",
               "csv",
@@ -390,7 +390,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T20:55:17.636Z",
+    "last_updated": "2026-12-01T03:12:26.155Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AWK frameworks, libraries, software and resources",
