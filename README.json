@@ -308,7 +308,7 @@
             "open_issues": 13,
             "owner": "onetrueawk",
             "repo": "awk",
-            "stars": 2236,
+            "stars": 2238,
             "topics": []
           },
           "first_seen": "2026-08-28T22:46:09.785Z"
@@ -390,7 +390,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T03:12:26.155Z",
+    "last_updated": "2026-12-02T11:18:51.167Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AWK frameworks, libraries, software and resources",
